@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+h5py
+openpyxl
+matplotlib
+jupyter
+mne          # only for make_bids.py
+mne-bids     # only for make_bids.py

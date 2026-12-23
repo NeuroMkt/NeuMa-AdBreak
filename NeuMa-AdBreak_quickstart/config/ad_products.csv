@@ -1,0 +1,13 @@
+ad_version,product_slot,excel_prefix,product_name,offer_type,price_eur,regular_price_eur,on_offer
+V1,Product1,Dettol,Dettol Detergent,-50%,2.22,4.44,Yes
+V1,Product2,Fairy,Fairy Dish Soap,1+1,,,Yes
+V1,Product3,Nestle_Fitness,Nestlé Fitness Cereal,Only,1.60,,Yes
+V1,Product4,Sithon_Honey,Sithon Honey,-50%,5.49,,Yes
+V2,Product1,Dettol,Dettol Detergent,1+1,,,Yes
+V2,Product2,Fairy,Fairy Dish Soap,Only,1.69,,Yes
+V2,Product3,Nestle_Fitness,Nestlé Fitness Cereal,-50%,1.60,,Yes
+V2,Product4,Sithon_Honey,Sithon Honey,1+1,,,Yes
+V3,Product1,Dettol,Dettol Detergent,Only,2.22,,Yes
+V3,Product2,Fairy,Fairy Dish Soap,-50%,1.69,,Yes
+V3,Product3,Nestle_Fitness,Nestlé Fitness Cereal,1+1,,,Yes
+V3,Product4,Sithon_Honey,Sithon Honey,Only,5.49,,Yes

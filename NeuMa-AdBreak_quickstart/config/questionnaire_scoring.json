@@ -1,0 +1,160 @@
+{
+ "description": "Scoring rules for the NeuMa-AdBreak questionnaire (raw 1-5 workbook -> pre-processed 1-10 workbook). Shared by the MATLAB and Python code.",
+ "rescale_formula": "x10 = 1 + (x5 - 1) * 9/4",
+ "rounding": "Composite scores are kept at full precision in the .mat/.h5 files. In the released pre-processed workbook, 2-decimal scores (scale composites, product attitude) are rounded half away from zero (MATLAB round(x*100)/100, Excel ROUND). Purchase intention: median of the four 1-5 entries rounded half away from zero, then rescaled. Means ignore empty cells (Excel AVERAGE) and are summed in item order.",
+ "scales": [
+  {
+   "output": "Impulsive_Buying_Score",
+   "struct_field": "ImpulsiveBuying",
+   "items": [
+    "Impulse_01",
+    "Impulse_02",
+    "Impulse_03",
+    "Impulse_04",
+    "Impulse_05",
+    "Impulse_06",
+    "Impulse_07",
+    "Impulse_08",
+    "Impulse_09"
+   ],
+   "reverse": [
+    "Impulse_08"
+   ]
+  },
+  {
+   "output": "Variety_Seeking_Score",
+   "struct_field": "VarietySeeking",
+   "items": [
+    "Variety_01",
+    "Variety_02",
+    "Variety_03",
+    "Variety_04",
+    "Variety_05"
+   ],
+   "reverse": [
+    "Variety_01",
+    "Variety_03",
+    "Variety_05"
+   ]
+  },
+  {
+   "output": "Utilitarian_Score",
+   "struct_field": "UtilitarianShopping",
+   "items": [
+    "Utilitarian_01",
+    "Utilitarian_02",
+    "Utilitarian_03",
+    "Utilitarian_04",
+    "Utilitarian_05",
+    "Utilitarian_06",
+    "Utilitarian_07"
+   ],
+   "reverse": []
+  },
+  {
+   "output": "Hedonic_Score",
+   "struct_field": "HedonicShopping",
+   "items": [
+    "Hedonic_01",
+    "Hedonic_02",
+    "Hedonic_03",
+    "Hedonic_04",
+    "Hedonic_05",
+    "Hedonic_06",
+    "Hedonic_07"
+   ],
+   "reverse": [
+    "Hedonic_07"
+   ]
+  },
+  {
+   "output": "Deal_Seeking_Score",
+   "struct_field": "DealSeeking",
+   "items": [
+    "Deal_Seeking_01",
+    "Deal_Seeking_02",
+    "Deal_Seeking_03",
+    "Deal_Seeking_04"
+   ],
+   "reverse": []
+  },
+  {
+   "output": "Ad_Attitude_Score",
+   "struct_field": "Advertisement",
+   "items": [
+    "Ad_Attitude_01",
+    "Ad_Attitude_02",
+    "Ad_Attitude_03",
+    "Ad_Attitude_04",
+    "Ad_Attitude_05",
+    "Ad_Attitude_06",
+    "Ad_Attitude_07"
+   ],
+   "reverse": [
+    "Ad_Attitude_02",
+    "Ad_Attitude_05",
+    "Ad_Attitude_06",
+    "Ad_Attitude_07"
+   ]
+  },
+  {
+   "output": "Cartoon_Attitude_Score",
+   "struct_field": "Cartoon",
+   "items": [
+    "Cartoon_Attitude_01"
+   ],
+   "reverse": []
+  }
+ ],
+ "products": [
+  {
+   "slot": "Product1",
+   "prefix": "Dettol"
+  },
+  {
+   "slot": "Product2",
+   "prefix": "Fairy"
+  },
+  {
+   "slot": "Product3",
+   "prefix": "Nestle_Fitness"
+  },
+  {
+   "slot": "Product4",
+   "prefix": "Sithon_Honey"
+  }
+ ],
+ "product_attitude_items": [
+  "Attitude_Like",
+  "Attitude_Good",
+  "Attitude_Positive",
+  "Attitude_Recommend"
+ ],
+ "product_rescaled_items": [
+  "Attitude_Like",
+  "Attitude_Good",
+  "Attitude_Positive",
+  "Attitude_Recommend",
+  "Familiarity"
+ ],
+ "purchase_intention_items": [
+  "PI_Item_1",
+  "PI_Item_2",
+  "PI_Item_3",
+  "PI_Item_4"
+ ],
+ "already_1to10": [
+  "Choice_Influence_Price",
+  "Choice_Influence_Brand",
+  "Choice_Influence_Discount",
+  "Choice_Influence_Promotion",
+  "Choice_Influence_Recommendations"
+ ],
+ "education_short_labels": {
+  "Upper secondary school": "Upper secondary",
+  "Post-secondary vocational training": "Post-secondary vocational",
+  "Bachelor's degree (university or technological institute)": "Bachelor's",
+  "Master's degree": "Master's",
+  "Doctorate (PhD)": "PhD"
+ }
+}
