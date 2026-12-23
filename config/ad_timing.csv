@@ -1,0 +1,19 @@
+versions,n_frames_video,segment,label,frame_start,frame_end,n_frames,t_start_s,t_end_s,duration_s,marker_index_start,marker_index_end,product_slot
+V1 V3,2871,film_part1,Film (part 1),1,1840,1840,0.0000,122.6667,122.6667,2,1841,
+V1 V3,2871,ad,Advertisement (whole),1841,2312,472,122.6667,154.1333,31.4667,1842,2313,
+V1 V3,2871,ad_intro,Advertisement intro,1841,1896,56,122.6667,126.4000,3.7333,1842,1897,
+V1 V3,2871,product1,Dettol Detergent,1897,1987,91,126.4000,132.4667,6.0667,1898,1988,Product1
+V1 V3,2871,product2,Fairy Dish Soap,1988,2087,100,132.4667,139.1333,6.6667,1989,2088,Product2
+V1 V3,2871,product3,Nestle Fitness Cereal,2088,2181,94,139.1333,145.4000,6.2667,2089,2182,Product3
+V1 V3,2871,product4,Sithon Honey,2182,2272,91,145.4000,151.4667,6.0667,2183,2273,Product4
+V1 V3,2871,ad_outro,Advertisement outro,2273,2312,40,151.4667,154.1333,2.6667,2274,2313,
+V1 V3,2871,film_part2,Film (part 2),2313,end,,154.1333,end,,2314,end,
+V2,2873,film_part1,Film (part 1),1,1840,1840,0.0000,122.6667,122.6667,2,1841,
+V2,2873,ad,Advertisement (whole),1841,2315,475,122.6667,154.3333,31.6667,1842,2316,
+V2,2873,ad_intro,Advertisement intro,1841,1898,58,122.6667,126.5333,3.8667,1842,1899,
+V2,2873,product1,Dettol Detergent,1899,1989,91,126.5333,132.6000,6.0667,1900,1990,Product1
+V2,2873,product2,Fairy Dish Soap,1990,2090,101,132.6000,139.3333,6.7333,1991,2091,Product2
+V2,2873,product3,Nestle Fitness Cereal,2091,2184,94,139.3333,145.6000,6.2667,2092,2185,Product3
+V2,2873,product4,Sithon Honey,2185,2275,91,145.6000,151.6667,6.0667,2186,2276,Product4
+V2,2873,ad_outro,Advertisement outro,2276,2315,40,151.6667,154.3333,2.6667,2277,2316,
+V2,2873,film_part2,Film (part 2),2316,end,,154.3333,end,,2317,end,

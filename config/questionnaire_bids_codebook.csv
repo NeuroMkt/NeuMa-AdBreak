@@ -1,0 +1,133 @@
+Variable,Description,Coding
+Subject_ID,Participant identifier in the released dataset (S01–S45; S35 not released).,Identifier
+Ad_Version,Version of the advertisement shown to the participant.,V1 / V2 / V3
+Age,Age (years),Number
+Gender,Gender,Category
+Handedness,Dominant hand,Category
+Education,Highest educational qualification,Upper secondary / Post-secondary vocational / Bachelor's / Master's / PhD (the form also offered Primary and Lower secondary; no released participant chose them)
+Marital_Status,Marital status,Category
+Has_Minor_Children,Do you have underage children?,Yes / No
+Supermarket_Visits_Per_Week,How many times per week do you visit a supermarket?,Category
+Supermarket_Visit_Duration,Approximately how long does one supermarket visit last?,Category
+Choice_Influence_Price,How strongly does price influence your choice and purchase of consumer goods?,Influence 1-10 (not at all to very much)
+Choice_Influence_Brand,How strongly does brand influence your choice and purchase of consumer goods?,Influence 1-10 (not at all to very much)
+Choice_Influence_Discount,How strongly does the percentage discount influence your choice and purchase of consumer goods?,Influence 1-10 (not at all to very much)
+Choice_Influence_Promotion,"How strongly do promotional campaigns (e.g., leaflets, television) influence your choice and purchase of consumer goods?",Influence 1-10 (not at all to very much)
+Choice_Influence_Recommendations,"How strongly do recommendations from other people (e.g., family, friends) influence your choice and purchase of consumer goods?",Influence 1-10 (not at all to very much)
+Uses_Shopping_List,Do you use a shopping list when buying consumer goods at the supermarket?,Yes / No
+Impulse_01,I often make spontaneous purchases.,Rescaled 1-10 (original 5-point Likert)
+Impulse_02,"The phrase ""Just buy it"" describes the way I shop.",Rescaled 1-10 (original 5-point Likert)
+Impulse_03,I often buy things without thinking.,Rescaled 1-10 (original 5-point Likert)
+Impulse_04,"The phrase ""I see it, I buy it"" describes me.",Rescaled 1-10 (original 5-point Likert)
+Impulse_05,"The phrase ""Buy now, think about it later"" describes me.",Rescaled 1-10 (original 5-point Likert)
+Impulse_06,Sometimes I feel that I buy things on the spur of the moment.,Rescaled 1-10 (original 5-point Likert)
+Impulse_07,I buy things based on how I feel at that moment.,Rescaled 1-10 (original 5-point Likert)
+Impulse_08,I carefully plan most of my purchases.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Impulse_09,Sometimes I am a little careless about what I buy.,Rescaled 1-10 (original 5-point Likert)
+Impulsive_Buying_Score,Impulsive buying: composite score (higher = more of construct).,Calculated 1–10 (two decimals)
+Variety_01,I am reluctant to try new products.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Variety_02,I enjoy exploring and visiting alternative stores.,Rescaled 1-10 (original 5-point Likert)
+Variety_03,Exploring new stores is generally a waste of time.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Variety_04,I enjoy trying new products and brands for fun.,Rescaled 1-10 (original 5-point Likert)
+Variety_05,I prefer buying the same brand or product.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Variety_Seeking_Score,Variety seeking: composite score (higher = more of construct).,Calculated 1–10 (two decimals)
+Utilitarian_01,It is important to achieve exactly what I planned on each shopping trip.,Rescaled 1-10 (original 5-point Likert)
+Utilitarian_02,It is important to be able to buy exactly what I need.,Rescaled 1-10 (original 5-point Likert)
+Utilitarian_03,"When shopping, I want to find and buy only the products I am looking for.",Rescaled 1-10 (original 5-point Likert)
+Utilitarian_04,I feel frustrated when I have to visit another store to complete my shopping.,Rescaled 1-10 (original 5-point Likert)
+Utilitarian_05,It is important to feel that each shopping trip has been successful.,Rescaled 1-10 (original 5-point Likert)
+Utilitarian_06,It is important to feel really smart about my shopping choices.,Rescaled 1-10 (original 5-point Likert)
+Utilitarian_07,"For me, a good shopping trip is one that finishes successfully and very quickly.",Rescaled 1-10 (original 5-point Likert)
+Utilitarian_Score,Utilitarian shopping: composite score (higher = more of construct).,Calculated 1–10 (two decimals)
+Hedonic_01,Shopping is truly enjoyable.,Rescaled 1-10 (original 5-point Likert)
+Hedonic_02,"I often shop not because I have to, but because I want to.",Rescaled 1-10 (original 5-point Likert)
+Hedonic_03,"Compared with other things I could do, the time I spend shopping is truly enjoyable.",Rescaled 1-10 (original 5-point Likert)
+Hedonic_04,"On a shopping trip, I enjoy the shopping process or experience more than the products I buy.",Rescaled 1-10 (original 5-point Likert)
+Hedonic_05,I feel excited during a shopping trip.,Rescaled 1-10 (original 5-point Likert)
+Hedonic_06,Shopping gives me a sense of adventure.,Rescaled 1-10 (original 5-point Likert)
+Hedonic_07,Going shopping is not a very enjoyable experience for me.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Hedonic_Score,Hedonic shopping: composite score (higher = more of construct).,Calculated 1–10 (two decimals)
+Deal_Seeking_01,"I have favorite branded products, but most of the time I buy the brand that is on offer.",Rescaled 1-10 (original 5-point Likert)
+Deal_Seeking_02,I try to buy branded products that are on offer.,Rescaled 1-10 (original 5-point Likert)
+Deal_Seeking_03,I usually compare prices in order to buy the least expensive product.,Rescaled 1-10 (original 5-point Likert)
+Deal_Seeking_04,I usually obtain useful information about offers from other people when buying something.,Rescaled 1-10 (original 5-point Likert)
+Deal_Seeking_Score,Deal seeking: composite score (higher = more of construct).,Calculated 1–10 (two decimals)
+Ad_Attitude_01,I really like this advertisement.,Rescaled 1-10 (original 5-point Likert)
+Ad_Attitude_02,I do not think this advertisement is interesting.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Ad_Attitude_03,I think this advertisement is very persuasive.,Rescaled 1-10 (original 5-point Likert)
+Ad_Attitude_04,This advertisement is very appealing.,Rescaled 1-10 (original 5-point Likert)
+Ad_Attitude_05,This advertisement is easy to forget.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Ad_Attitude_06,This advertisement is not effective.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Ad_Attitude_07,This advertisement was annoying.,Rescaled 1-10 (original 5-point Likert; raw item direction retained)
+Ad_Attitude_Score,Advertisement attitude: composite score (higher = more of construct).,Calculated 1–10 (two decimals)
+Cartoon_Attitude_01,I found the cartoon interesting.,Rescaled 1-10 (original 5-point Likert)
+Cartoon_Attitude_Score,Cartoon attitude: composite score (higher = more of construct).,Rescaled 1–10 (single-item score)
+Recall_Count,How many advertised products can you recall?,Integer 1-4
+Fairy_GroundTruth_Name,Fairy Dish Soap: ground-truth product name shown in the advertisement; not participant-reported.,Text
+Fairy_GroundTruth_Price,"Fairy Dish Soap: price displayed in the advertisement, in EUR; not participant-reported.",Numeric price (EUR); empty for 1+1 offers (no price shown)
+Fairy_GroundTruth_On_Offer,Fairy Dish Soap: ground-truth indication of whether the product was on offer in the advertisement.,Yes / No
+Fairy_GroundTruth_Offer_Type,Fairy Dish Soap: ground-truth offer type displayed in the advertisement.,-50% / 1+1 / Only
+Fairy_Recalled,Fairy Dish Soap: whether the participant recalled this product.,Yes / No
+Fairy_Recall_Position,Fairy Dish Soap: participant-reported order/position in the recalled product list.,Integer 1–4; empty if product not recalled
+Fairy_On_Offer,Fairy Dish Soap: participant's response to whether this product was on offer.,Yes / No / Could not recall; empty if product not recalled
+Fairy_Recalled_Price,Fairy Dish Soap: price recalled by the participant for this product. See _Price_Not_Remembered.,Numeric recalled price (EUR); empty if not recalled or price not remembered
+Fairy_Price_Not_Remembered,Fairy Dish Soap: participant recalled the product but could not remember its price.,Yes / No; empty if product not recalled
+Fairy_Attitude_Like,Fairy Dish Soap: I like this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Fairy_Attitude_Good,Fairy Dish Soap: I think this is a good product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Fairy_Attitude_Positive,Fairy Dish Soap: I feel positively about this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Fairy_Attitude_Recommend,Fairy Dish Soap: I would recommend this product to other people.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Fairy_Attitude_Score,Fairy Dish Soap: arithmetic mean of the four product attitude ratings.,Calculated 1–10 (two decimals); empty if product not recalled
+Fairy_Familiarity,Fairy Dish Soap: How familiar are you with this product?,Rescaled familiarity 1-10 (original 1-5; not at all to extremely familiar); empty if product not recalled
+Fairy_Purchase_Intention_Score,"Fairy Dish Soap: SINGLE purchase-intention score on the rescaled 1–10 metric (1=lower, 10=higher; direction follows the original numeric coding).",Rescaled 1–10 category; empty if product not recalled
+Fairy_Purchase_Factors,Fairy Dish Soap: What factors would influence the participant if they chose to buy the product?,English multi-select labels separated by commas; empty if product not recalled
+Dettol_GroundTruth_Name,Dettol Detergent: ground-truth product name shown in the advertisement; not participant-reported.,Text
+Dettol_GroundTruth_Price,"Dettol Detergent: price displayed in the advertisement, in EUR; not participant-reported.",Numeric price (EUR); empty for 1+1 offers (no price shown)
+Dettol_GroundTruth_On_Offer,Dettol Detergent: ground-truth indication of whether the product was on offer in the advertisement.,Yes / No
+Dettol_GroundTruth_Offer_Type,Dettol Detergent: ground-truth offer type displayed in the advertisement.,-50% / 1+1 / Only
+Dettol_Recalled,Dettol Detergent: whether the participant recalled this product.,Yes / No
+Dettol_Recall_Position,Dettol Detergent: participant-reported order/position in the recalled product list.,Integer 1–4; empty if product not recalled
+Dettol_On_Offer,Dettol Detergent: participant's response to whether this product was on offer.,Yes / No / Could not recall; empty if product not recalled
+Dettol_Recalled_Price,Dettol Detergent: price recalled by the participant for this product. See _Price_Not_Remembered.,Numeric recalled price (EUR); empty if not recalled or price not remembered
+Dettol_Price_Not_Remembered,Dettol Detergent: participant recalled the product but could not remember its price.,Yes / No; empty if product not recalled
+Dettol_Attitude_Like,Dettol Detergent: I like this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Dettol_Attitude_Good,Dettol Detergent: I think this is a good product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Dettol_Attitude_Positive,Dettol Detergent: I feel positively about this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Dettol_Attitude_Recommend,Dettol Detergent: I would recommend this product to other people.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Dettol_Attitude_Score,Dettol Detergent: arithmetic mean of the four product attitude ratings.,Calculated 1–10 (two decimals); empty if product not recalled
+Dettol_Familiarity,Dettol Detergent: How familiar are you with this product?,Rescaled familiarity 1-10 (original 1-5; not at all to extremely familiar); empty if product not recalled
+Dettol_Purchase_Intention_Score,"Dettol Detergent: SINGLE purchase-intention score on the rescaled 1–10 metric (1=lower, 10=higher; direction follows the original numeric coding).",Rescaled 1–10 category; empty if product not recalled
+Dettol_Purchase_Factors,Dettol Detergent: What factors would influence the participant if they chose to buy the product?,English multi-select labels separated by commas; empty if product not recalled
+Nestle_Fitness_GroundTruth_Name,Nestlé Fitness Cereal: ground-truth product name shown in the advertisement; not participant-reported.,Text
+Nestle_Fitness_GroundTruth_Price,"Nestlé Fitness Cereal: price displayed in the advertisement, in EUR; not participant-reported.",Numeric price (EUR); empty for 1+1 offers (no price shown)
+Nestle_Fitness_GroundTruth_On_Offer,Nestlé Fitness Cereal: ground-truth indication of whether the product was on offer in the advertisement.,Yes / No
+Nestle_Fitness_GroundTruth_Offer_Type,Nestlé Fitness Cereal: ground-truth offer type displayed in the advertisement.,-50% / 1+1 / Only
+Nestle_Fitness_Recalled,Nestlé Fitness Cereal: whether the participant recalled this product.,Yes / No
+Nestle_Fitness_Recall_Position,Nestlé Fitness Cereal: participant-reported order/position in the recalled product list.,Integer 1–4; empty if product not recalled
+Nestle_Fitness_On_Offer,Nestlé Fitness Cereal: participant's response to whether this product was on offer.,Yes / No / Could not recall; empty if product not recalled
+Nestle_Fitness_Recalled_Price,Nestlé Fitness Cereal: price recalled by the participant for this product. See _Price_Not_Remembered.,Numeric recalled price (EUR); empty if not recalled or price not remembered
+Nestle_Fitness_Price_Not_Remembered,Nestlé Fitness Cereal: participant recalled the product but could not remember its price.,Yes / No; empty if product not recalled
+Nestle_Fitness_Attitude_Like,Nestle Fitness Whole-Grain Cereal: I like this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Nestle_Fitness_Attitude_Good,Nestle Fitness Whole-Grain Cereal: I think this is a good product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Nestle_Fitness_Attitude_Positive,Nestle Fitness Whole-Grain Cereal: I feel positively about this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Nestle_Fitness_Attitude_Recommend,Nestle Fitness Whole-Grain Cereal: I would recommend this product to other people.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Nestle_Fitness_Attitude_Score,Nestlé Fitness Cereal: arithmetic mean of the four product attitude ratings.,Calculated 1–10 (two decimals); empty if product not recalled
+Nestle_Fitness_Familiarity,Nestle Fitness Whole-Grain Cereal: How familiar are you with this product?,Rescaled familiarity 1-10 (original 1-5; not at all to extremely familiar); empty if product not recalled
+Nestle_Fitness_Purchase_Intention_Score,"Nestlé Fitness Cereal: SINGLE purchase-intention score on the rescaled 1–10 metric (1=lower, 10=higher; direction follows the original numeric coding).",Rescaled 1–10 category; empty if product not recalled
+Nestle_Fitness_Purchase_Factors,Nestle Fitness Whole-Grain Cereal: What factors would influence the participant if they chose to buy the product?,English multi-select labels separated by commas; empty if product not recalled
+Sithon_Honey_GroundTruth_Name,Sithon Honey: ground-truth product name shown in the advertisement; not participant-reported.,Text
+Sithon_Honey_GroundTruth_Price,"Sithon Honey: price displayed in the advertisement, in EUR; not participant-reported.",Numeric price (EUR); empty for 1+1 offers (no price shown)
+Sithon_Honey_GroundTruth_On_Offer,Sithon Honey: ground-truth indication of whether the product was on offer in the advertisement.,Yes / No
+Sithon_Honey_GroundTruth_Offer_Type,Sithon Honey: ground-truth offer type displayed in the advertisement.,-50% / 1+1 / Only
+Sithon_Honey_Recalled,Sithon Honey: whether the participant recalled this product.,Yes / No
+Sithon_Honey_Recall_Position,Sithon Honey: participant-reported order/position in the recalled product list.,Integer 1–4; empty if product not recalled
+Sithon_Honey_On_Offer,Sithon Honey: participant's response to whether this product was on offer.,Yes / No / Could not recall; empty if product not recalled
+Sithon_Honey_Recalled_Price,Sithon Honey: price recalled by the participant for this product. See _Price_Not_Remembered.,Numeric recalled price (EUR); empty if not recalled or price not remembered
+Sithon_Honey_Price_Not_Remembered,Sithon Honey: participant recalled the product but could not remember its price.,Yes / No; empty if product not recalled
+Sithon_Honey_Attitude_Like,Sithon Honey: I like this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Sithon_Honey_Attitude_Good,Sithon Honey: I think this is a good product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Sithon_Honey_Attitude_Positive,Sithon Honey: I feel positively about this product.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Sithon_Honey_Attitude_Recommend,Sithon Honey: I would recommend this product to other people.,Rescaled 1-10 (original 5-point Likert); empty if product not recalled
+Sithon_Honey_Attitude_Score,Sithon Honey: arithmetic mean of the four product attitude ratings.,Calculated 1–10 (two decimals); empty if product not recalled
+Sithon_Honey_Familiarity,Sithon Honey: How familiar are you with this product?,Rescaled familiarity 1-10 (original 1-5; not at all to extremely familiar); empty if product not recalled
+Sithon_Honey_Purchase_Intention_Score,"Sithon Honey: SINGLE purchase-intention score on the rescaled 1–10 metric (1=lower, 10=higher; direction follows the original numeric coding).",Rescaled 1–10 category; empty if product not recalled
+Sithon_Honey_Purchase_Factors,Sithon Honey: What factors would influence the participant if they chose to buy the product?,English multi-select labels separated by commas; empty if product not recalled

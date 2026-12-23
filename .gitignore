@@ -1,0 +1,16 @@
+# data come from figshare (see README)
+data/*
+!data/README.md
+# outputs of the scripts
+quality/
+work/
+tests/matlab_*.mat
+NeuMa-AdBreak_quickstart/data/bids/
+# Python / Jupyter / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db

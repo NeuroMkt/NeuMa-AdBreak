@@ -1,0 +1,5 @@
+{
+ "_comment": "Only needed to re-run the pre-processing: folder of clean_rawdata 2.0 (https://github.com/sccn/clean_rawdata), with forward slashes. xdf_matlab can stay empty: a copy is included in code/matlab/external.",
+ "xdf_matlab": "",
+ "clean_rawdata": "C:/toolboxes/clean_rawdata"
+}
